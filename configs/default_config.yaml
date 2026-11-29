@@ -1,0 +1,29 @@
+data:
+  sampling_rate: 100
+  window_size: 300
+  stride: 150
+  channels: 6
+  synthetic_subjects: 6
+  synthetic_samples_per_subject: 24
+model:
+  latent_dim: 64
+  ssm_state_dim: 16
+  dropout: 0.2
+  lr: 0.001
+  epochs: 25
+  batch_size: 64
+conformal:
+  alpha_fn: 0.01
+  alpha_fp: 0.03
+memory:
+  k_neighbors: 4
+fusion:
+  neural_reliability: 0.65
+  memory_reliability: 0.55
+  biomechanical_reliability: 0.60
+policy:
+  fn_cost: 10.0
+  fp_cost: 1.0
+  monitor_cost: 0.3
+paths:
+  results: results

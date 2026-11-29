@@ -1,0 +1,11 @@
+\begin{tabular}{lrrrrrrr}
+\hline
+Method & Sens. (\%) & Spec. (\%) & Macro-F1 (\%) & Esc. (\%) & Cost & ms & $p$ \\
+\hline
+Rung 1: Primary Detector Only (InceptionMamba) & 98.22 & 78.95 & 87.37 & 0.00 & 3752.0 & 1.417 & 1 \\
+Rung 2: Gate Only & 98.17 & 80.04 & 87.96 & 19.23 & 3675.0 & 1.415 & 0.4164 \\
+Rung 3: Gate + k-NN Memory & 98.97 & 72.77 & 84.22 & 19.23 & 3786.0 & 1.782 & 0.5683 \\
+Rung 4: Gate + Local Biomechanical Rules & 98.97 & 72.77 & 84.22 & 19.23 & 3786.0 & 1.477 & 0.5683 \\
+Rung 5: Gate + k-NN + Local Bio-Rules (Full Neuro-Symbolic MAS) & 98.97 & 72.77 & 84.22 & 19.23 & 3786.0 & 1.910 & 0.5683 \\
+\hline
+\end{tabular}

@@ -1,0 +1,5 @@
+datasets/kfall_preprocessed.npz filter=lfs diff=lfs merge=lfs -text
+datasets/mobifall_preprocessed.npz filter=lfs diff=lfs merge=lfs -text
+datasets/sisfall_preprocessed.npz filter=lfs diff=lfs merge=lfs -text
+results/**/predictions.json filter=lfs diff=lfs merge=lfs -text
+results/**/baseline_metrics.json filter=lfs diff=lfs merge=lfs -text

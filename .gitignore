@@ -1,0 +1,28 @@
+# Local environments and caches
+.venv/
+__pycache__/
+*.py[cod]
+
+# Raw and archive datasets
+datasets/datasets/
+datasets.zip
+*.zip
+
+# VS Code and chat data
+.vscode/
+chat.json
+
+# Intermediate/in-progress experiment directories
+results_mobifall_fixed25_xpu/
+results_mobifall_fixed_xpu/
+results_sisfall_loso38_xpu_full/sisfall_full.log
+sisfall_full.log
+sisfall_exit.log
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+
+# Large generated prediction artifacts (reproducible locally)
+**/predictions.json
+**/baseline_metrics.json
